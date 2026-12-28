@@ -1,0 +1,142 @@
+[
+  {
+    "id": "01-iot-scales",
+    "area": "Smart IoT waste measurement",
+    "pillar": "Product",
+    "en": "Most hotels don't know what they throw away.\n\nNot because they don't care — because nobody weighs it.\n\nKitchen staff are busy. The bin goes out at 23:00. The number lands in a spreadsheet that nobody opens, and it's already a guess by the time it does.\n\nAtikova starts where every real zero-waste program has to start: a sensor on the bin.\n\nWeight, food type, and reason for waste — surplus cooking, expiry, prep trim — captured automatically, no manual entry.\n\nYou cannot reduce what you cannot see. Full stop.",
+    "fa": "بیشتر هتل‌ها نمی‌دانند چه چیزی دور می‌ریزند.\n\nنه از بی‌توجهی — چون هیچ‌کس وزنش نمی‌کند.\n\nپرسنل آشپزخانه درگیرند. سطل ساعت ۲۳ بیرون می‌رود. عدد در فایلی می‌نشیند که کسی بازش نمی‌کند و تا آن لحظه هم دیگر حدس است.\n\nآتیکوا از همان‌جایی شروع می‌کند که هر برنامهٔ واقعی «پسماند صفر» باید شروع شود: یک سنسور روی سطل.\n\nوزن، نوع ماده غذایی و علت دورریز — مازاد پخت، انقضا، ضایعات آماده‌سازی — خودکار ثبت می‌شود، بدون ثبت دستی.\n\nچیزی را که نمی‌بینید نمی‌توانید کم کنید. تمام.",
+    "hashtags": [
+      "#ZeroWaste",
+      "#FoodWaste",
+      "#Hospitality",
+      "#IoT",
+      "#Atikova"
+    ]
+  },
+  {
+    "id": "02-ai-yield",
+    "area": "AI yield & demand forecasting",
+    "pillar": "Product",
+    "en": "Waste data on its own is just a diary. Waste data tied to reservations is a decision.\n\nAtikova's second layer connects what was thrown out to what was expected: bookings, tourist season, day of week, menu cycle.\n\nThe output is boring on purpose — a short daily list for the chef and the purchasing manager:\n• buy less of this\n• prep less of that\n• this item is consistently expiring before it's used\n\nPublished results from this class of system land in the 20–30% range for raw-material cost and around 25% for disposal cost.\n\nNo new equipment, no new staff. The savings come from the same kitchen, doing slightly different math.",
+    "fa": "دادهٔ پسماند به‌تنهایی یک دفتر خاطرات است. دادهٔ پسماند که به رزرواسیون وصل شود، یک تصمیم است.\n\nلایهٔ دوم آتیکوا آنچه دور ریخته شده را به آنچه انتظار می‌رفت وصل می‌کند: رزروها، فصل گردشگری، روز هفته، چرخهٔ منو.\n\nخروجی عمداً کسل‌کننده است — یک فهرست کوتاه روزانه برای سرآشپز و مدیر تدارکات:\n• از این کمتر بخر\n• از آن کمتر بپز\n• این قلم همیشه قبل از مصرف منقضی می‌شود\n\nنتایج منتشرشده در این دسته سیستم‌ها، ۲۰ تا ۳۰ درصد کاهش هزینهٔ مواد اولیه و حدود ۲۵ درصد کاهش هزینهٔ دفع پسماند است.\n\nبدون تجهیز جدید، بدون پرسنل جدید. صرفه‌جویی از همان آشپزخانه می‌آید، با حساب‌وکتاب کمی متفاوت.",
+    "hashtags": [
+      "#AI",
+      "#Forecasting",
+      "#FoodCost",
+      "#Sustainability",
+      "#Atikova"
+    ]
+  },
+  {
+    "id": "03-biodigester-methane",
+    "area": "On-site biodigestion & methane",
+    "pillar": "Impact",
+    "en": "A tonne of food waste in a landfill is not a waste problem. It's a methane problem.\n\nAs it decomposes without oxygen, food waste releases methane — a gas with roughly 80x the warming effect of CO2 over a 20-year window.\n\nThe fastest way to cut that is not better trucks. It's making the landfill trip unnecessary.\n\nAtikova's on-site biodigesters and composting units turn non-recyclable organic waste into standard bio-compost and grey water on the property. The hotel's landscape gets free fertilizer. The municipal landfill gets nothing.\n\nSame kitchen. Same staff. One fewer truck leaving at 23:00.",
+    "fa": "یک تن پسماند غذا در لندفیل، مسئلهٔ زباله نیست. مسئلهٔ متان است.\n\nوقتی بدون اکسیژن تجزیه می‌شود، متان آزاد می‌کند — گازی با اثر گرمایشی حدود ۸۰ برابر CO2 در بازهٔ ۲۰ ساله.\n\nسریع‌ترین راه کاهش آن، کامیون بهتر نیست. بی‌نیاز کردن سفر به لندفیل است.\n\nهاضم‌های بی‌هوازی و کمپوست‌سازهای در محل آتیکوا، پسماند آلی غیرقابل بازیافت را در همان ملک به بیوکمپوست استاندارد و آب خاکستری تبدیل می‌کنند. فضای سبز هتل کود رایگان می‌گیرد. لندفیل شهری هیچ.\n\nهمان آشپزخانه. همان پرسنل. یک کامیون کمتر که ساعت ۲۳ بیرون می‌رود.",
+    "hashtags": [
+      "#Methane",
+      "#ClimateAction",
+      "#Composting",
+      "#WasteToValue",
+      "#Atikova"
+    ]
+  },
+  {
+    "id": "04-scope3-cbam",
+    "area": "Scope 3 carbon credits & CBAM",
+    "pillar": "Business",
+    "en": "Your sustainability report has a hole in it, and it's in the kitchen.\n\nScope 3 is where most of a hospitality group's footprint actually lives — and food waste is one of the few parts of it you can measure, reduce, and document in the same quarter.\n\nEvery tonne of methane avoided is a number with an audit trail: weighed, photographed, timestamped.\n\nThat is what makes it usable for two things at once:\n1. an ESG / Scope 3 line your auditor will accept\n2. a CBAM-ready file as the EU border carbon mechanism tightens\n\nWaste management stops being a cost line and starts being evidence.",
+    "fa": "گزارش پایداری‌تان یک سوراخ دارد، و آن سوراخ در آشپزخانه است.\n\nScope 3 همان‌جایی است که بخش عمدهٔ ردپای یک هلدینگ مهمان‌پذیری واقعاً می‌نشیند — و پسماند غذا یکی از معدود بخش‌هایی است که می‌توان در همان سه‌ماه اندازه‌اش گرفت، کمش کرد و مستندش کرد.\n\nهر تن متانِ اجتناب‌شده یک عدد با ردپای قابل حسابرسی است: توزین‌شده، عکس‌دار، زمان‌دار.\n\nهمین آن را هم‌زمان برای دو کار قابل استفاده می‌کند:\n۱. یک ردیف Scope 3 که حسابرس بپذیرد\n۲. یک پروندهٔ آمادهٔ CBAM هم‌زمان با سخت‌تر شدن مکانیزم کربن مرزی اتحادیهٔ اروپا\n\nمدیریت پسماند از یک ردیف هزینه به یک مدرک تبدیل می‌شود.",
+    "hashtags": [
+      "#Scope3",
+      "#CBAM",
+      "#ESG",
+      "#CarbonCredits",
+      "#Atikova"
+    ]
+  },
+  {
+    "id": "05-cop31-compliance",
+    "area": "COP31 Antalya host readiness",
+    "pillar": "Market",
+    "en": "Antalya is about to host COP31, and the city's hotels will be judged on more than their ballrooms.\n\nDelegations, press and NGOs will all file something about what they saw. \"Zero-waste certified accommodation\" is a line a host venue can earn before the first delegation lands — or spend the summit explaining why it doesn't have one.\n\nAtikova's compliance package is built for that window:\n• sensors installed in the main kitchen and buffet\n• staff trained in one 30-minute session\n• a live dashboard that holds up in front of a diplomatic delegation\n• a certificate draft issued in the hotel's name\n\nThe 30-day pilot is free for the top 100 Turkish venues. There is no version of this where waiting is the cheaper option.",
+    "fa": "آنتالیا دارد میزبان COP31 می‌شود، و هتل‌های شهر بیش از تالارهای پذیرایی‌شان داوری خواهند شد.\n\nهیئت‌ها، رسانه‌ها و سازمان‌های مردم‌نهاد همه چیزی دربارهٔ آنچه دیدند می‌نویسند. «اقامتگاه دارای گواهی پسماند صفر» خطی است که یک میزبان می‌تواند پیش از رسیدن اولین هیئت به دست آورد — یا تمام اجلاس را صرف توضیح این کند که چرا ندارد.\n\nبستهٔ انطباق آتیکوا برای همین پنجره ساخته شده:\n• نصب سنسور در آشپزخانهٔ اصلی و بوفه\n• آموزش پرسنل در یک جلسهٔ ۳۰ دقیقه‌ای\n• داشبورد زنده که جلوی یک هیئت دیپلماتیک قابل ارائه باشد\n• پیش‌نویس گواهی به نام هتل\n\nپایلوت ۳۰ روزه برای ۱۰۰ مجموعهٔ برتر ترکیه رایگان است. نسخه‌ای از این ماجرا وجود ندارد که در آن صبر کردن ارزان‌تر باشد.",
+    "hashtags": [
+      "#COP31",
+      "#Antalya",
+      "#ZeroWaste",
+      "#Tourism",
+      "#Atikova"
+    ]
+  },
+  {
+    "id": "06-hotels",
+    "area": "Hospitality sector",
+    "pillar": "Sector",
+    "en": "A hotel buffet is a beautiful machine for generating waste.\n\nIt has to look full at 20:00 and still full at 22:30, for guests who may not come. That's not incompetence — that's the business model.\n\nWhich is exactly why hospitality is where zero-waste programs either work or die. The waste is structural, so the fix has to be structural too: measure at the bin, forecast against occupancy, digest on site.\n\nAtikova's first 10 sectors start here, because a hotel is the hardest and most visible case. If it works on a buffet line in Antalya in July, it works anywhere.\n\nHospitality leads the list. Municipalities, supermarkets and campuses follow.",
+    "fa": "بوفهٔ یک هتل یک ماشین زیبا برای تولید پسماند است.\n\nباید ساعت ۲۰ پر باشد و ساعت ۲۲:۳۰ هم پر، برای مهمانی که ممکن است نیاید. این بی‌کفایتی نیست — خودِ مدل کسب‌وکار است.\n\nدقیقاً به همین دلیل مهمان‌پذیری جایی است که برنامه‌های پسماند صفر یا جواب می‌دهند یا می‌میرند. پسماند ساختاری است، پس راه‌حل هم باید ساختاری باشد: اندازه‌گیری سرِ سطل، پیش‌بینی بر پایهٔ اشغال، هضم در محل.\n\n۱۰ حوزهٔ نخست آتیکوا از اینجا شروع می‌شود، چون هتل سخت‌ترین و در دیدترین حالت است. اگر روی خط بوفهٔ آنتالیا در تیرماه جواب بدهد، هر جا جواب می‌دهد.\n\nمهمان‌پذیری صدر فهرست است. شهرداری‌ها، سوپرمارکت‌ها و دانشگاه‌ها بعد از آن.",
+    "hashtags": [
+      "#Hospitality",
+      "#Hotels",
+      "#FoodWaste",
+      "#Operations",
+      "#Atikova"
+    ]
+  },
+  {
+    "id": "07-retail",
+    "area": "Supermarkets & food retail",
+    "pillar": "Sector",
+    "en": "In food retail, the waste isn't a bin problem. It's a shelf problem.\n\nA supermarket throws away product for reasons that are almost entirely predictable: over-ordering on perishables, poor rotation, discount timing that arrives one day too late.\n\nNone of that needs a camera in the aisle. It needs the waste log joined to the ordering data, and someone acting on the join every morning.\n\nAtikova treats retail the same way it treats a hotel kitchen: weigh what leaves, connect it to what was bought, and let the forecast change tomorrow's purchase order.\n\nThe margin is already thin. Wasted perishables are one of the last places with 20% left to find.",
+    "fa": "در خرده‌فروشی مواد غذایی، پسماند مسئلهٔ سطل نیست. مسئلهٔ قفسه است.\n\nسوپرمارکت به دلایلی کالا دور می‌ریزد که تقریباً همه‌شان قابل پیش‌بینی‌اند: سفارش بیش از حد کالای فسادپذیر، چرخش ضعیف، و زمان تخفیف که یک روز دیر می‌رسد.\n\nهیچ‌کدام دوربین در راهرو لازم ندارد. لاگ پسماند را باید به دادهٔ سفارش وصل کرد و هر صبح کسی بر اساس آن تصمیم بگیرد.\n\nآتیکوا با خرده‌فروشی همان کار آشپزخانهٔ هتل را می‌کند: وزن کردن آنچه بیرون می‌رود، وصل کردنش به آنچه خریده شده، و گذاشتن پیش‌بینی روی سفارش فردا.\n\nحاشیهٔ سود از قبل نازک است. کالای فسادپذیرِ تلف‌شده یکی از آخرین جاهایی است که هنوز ۲۰ درصد در آن پیدا می‌شود.",
+    "hashtags": [
+      "#Retail",
+      "#Supermarkets",
+      "#SupplyChain",
+      "#FoodWaste",
+      "#Atikova"
+    ]
+  },
+  {
+    "id": "08-municipal",
+    "area": "Municipalities",
+    "pillar": "Sector",
+    "en": "A municipality cannot fix organic waste it cannot see.\n\nCity-level data usually arrives as tonnage at the gate — one number, weeks late, already aggregated past the point of being actionable.\n\nWhat a city actually needs is source-level: which district, which building type, which day. That's what makes routing, pricing and enforcement decisions possible instead of theatrical.\n\nAtikova's municipal file is a 90-day pilot, not a five-year master plan: instrument a defined set of generators, publish a live dashboard, and let the city decide what to scale with real numbers in hand.\n\nPoliticians get credit for visible change. Engineers get data. Both are cheaper than a new landfill.",
+    "fa": "شهرداری نمی‌تواند پسماند آلی‌ای را که نمی‌بیند اصلاح کند.\n\nدادهٔ سطح شهر معمولاً به شکل تناژ دمِ درب می‌آید — یک عدد، چند هفته دیرتر، و آن‌قدر تجمیع‌شده که دیگر قابل اقدام نیست.\n\nچیزی که شهر واقعاً لازم دارد دادهٔ مبدأ است: کدام منطقه، کدام نوع ساختمان، کدام روز. همین است که تصمیم‌های مسیر جمع‌آوری، تعرفه و اجرا را ممکن می‌کند، نه نمایشی.\n\nپروندهٔ شهری آتیکوا یک پایلوت ۹۰ روزه است، نه یک طرح پنج‌ساله: تجهیز مجموعهٔ مشخصی از تولیدکنندگان پسماند، انتشار داشبورد زنده، و بعد تصمیم شهر برای توسعه با عدد واقعی در دست.\n\nسیاستمدار اعتبار تغییرِ دیدنی را می‌گیرد. مهندس داده را. هر دو از یک لندفیل جدید ارزان‌ترند.",
+    "hashtags": [
+      "#Municipal",
+      "#WasteManagement",
+      "#SmartCity",
+      "#PublicSector",
+      "#Atikova"
+    ]
+  },
+  {
+    "id": "09-campus",
+    "area": "Universities & campuses",
+    "pillar": "Sector",
+    "en": "A university campus is the best place to prove a zero-waste model — and the worst place to fake one.\n\nThousands of meals a day, a captive audience, a sustainability office that has to publish real numbers, and students who will absolutely check them.\n\nThat combination is why campus pilots are the credibility test. A dashboard that survives a student newspaper is a dashboard that survives an auditor.\n\nAtikova treats campuses as the reference case in its 10 impact sectors: instrument the dining halls, publish the reduction, and let the student body be the verification layer nobody can buy.\n\nIf the number is real, they'll defend it for you.",
+    "fa": "دانشگاه بهترین جا برای اثبات یک مدل پسماند صفر است — و بدترین جا برای جعل کردنش.\n\nهزاران وعده در روز، مخاطبی که راه فرار ندارد، دفتر پایداری‌ای که باید عدد واقعی منتشر کند، و دانشجویی که قطعاً عدد را چک می‌کند.\n\nهمین ترکیب، پایلوت دانشگاهی را به آزمون اعتبار تبدیل می‌کند. داشبوردی که از روزنامهٔ دانشجویی جان سالم ببرد، از حسابرس هم می‌برد.\n\nآتیکوا پردیس‌ها را به‌عنوان نمونهٔ مرجع در ۱۰ حوزهٔ اثرش می‌بیند: تجهیز سالن‌های غذا، انتشار عدد کاهش، و گذاشتن بدنهٔ دانشجویی به‌عنوان لایهٔ راستی‌آزمایی‌ای که کسی نمی‌تواند بخرد.\n\nاگر عدد واقعی باشد، خودشان از آن دفاع می‌کنند.",
+    "hashtags": [
+      "#HigherEducation",
+      "#Campus",
+      "#Sustainability",
+      "#ZeroWaste",
+      "#Atikova"
+    ]
+  },
+  {
+    "id": "10-investor-xprize",
+    "area": "Investors & XPRIZE",
+    "pillar": "Investor",
+    "en": "We registered Atikova in XPRIZE Carbon Removal for a specific reason: it forces you to prove removal, not intention.\n\nWaste-tech is crowded with dashboards that report activity. Reporting activity is easy. Reporting tonnes of CO2e actually avoided — with method, measurement and a paper trail — is not.\n\nThat's the whole design constraint at Atikova:\n• methane avoided is measured at the source, not modelled from averages\n• the certificate is issued per site, per period\n• the same record serves ESG reporting, CBAM, and a carbon credit\n\nA zero-waste program that can't survive an auditor is a marketing budget with a green logo. We'd rather build the boring version that can.",
+    "fa": "آتیکوا را در XPRIZE Carbon Removal ثبت کردیم به یک دلیل مشخص: این رقابت مجبورت می‌کند حذف کربن را اثبات کنی، نه نیت را.\n\nحوزهٔ فناوری پسماند پر است از داشبوردهایی که «فعالیت» گزارش می‌کنند. گزارش فعالیت آسان است. گزارش تناژ واقعی CO2e اجتناب‌شده — با متد، اندازه‌گیری و ردپای مستند — آسان نیست.\n\nکل قید طراحی آتیکوا همین است:\n• متان اجتناب‌شده در مبدأ اندازه‌گیری می‌شود، نه مدل‌شده از میانگین‌ها\n• گواهی به تفکیک سایت و دوره صادر می‌شود\n• همان رکورد هم برای ESG کار می‌کند، هم CBAM، هم اعتبار کربن\n\nبرنامهٔ پسماند صفری که از حسابرس جان سالم نبرد، یک بودجهٔ تبلیغاتی است با لوگوی سبز. ما ترجیح می‌دهیم نسخهٔ کسل‌کننده‌ای بسازیم که می‌برد.",
+    "hashtags": [
+      "#CarbonRemoval",
+      "#XPRIZE",
+      "#ClimateTech",
+      "#ImpactInvesting",
+      "#Atikova"
+    ]
+  }
+]

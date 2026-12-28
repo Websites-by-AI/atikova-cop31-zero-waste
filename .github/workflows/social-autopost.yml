@@ -1,0 +1,71 @@
+name: social-autopost
+
+# Publishes one queued Atikova post to the connected accounts via Zernio.
+# Default: Monday / Wednesday / Friday, 06:00 UTC = 09:00 Istanbul.
+#
+# Required repository secret:  ZERNIO_API_KEY
+# Without it the job exits green and does nothing (no failure spam).
+
+on:
+  schedule:
+    - cron: "0 6 * * 1,3,5"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "dry-run | draft | publish"
+        required: true
+        default: dry-run
+        type: choice
+        options: [dry-run, draft, publish]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: social-autopost
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: posting
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Check secret
+        id: gate
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+        run: |
+          if [ -z "$ZERNIO_API_KEY" ]; then
+            echo "ZERNIO_API_KEY secret is not set - skipping."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Post
+        if: steps.gate.outputs.run == 'true'
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          MODE: ${{ github.event.inputs.mode || 'publish' }}
+        run: node post.mjs --"$MODE"
+
+      - name: Commit state
+        if: steps.gate.outputs.run == 'true' && (github.event.inputs.mode == 'publish' || github.event_name == 'schedule')
+        run: |
+          git config user.name  "atikova-autopost[bot]"
+          git config user.email "autopost@users.noreply.github.com"
+          if ! git diff --quiet -- posting/state.json; then
+            git add posting/state.json
+            git commit -m "chore(social): record published post [skip ci]"
+            git push
+          else
+            echo "No state change."
+          fi
